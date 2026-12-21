@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 222">
+<defs>
+<pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#2149cf" opacity=".18"/></pattern>
+<pattern id="slat" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 0V8" stroke="#2149cf" stroke-width="2"/></pattern>
+<g id="tier" stroke-linejoin="round"><path d="M-33 0Q-12 1 0-11Q12 1 33 0L23 5H-23Z M-19 5V19H19V5M-12 7V16M-5 7V16M5 7V16M12 7V16"/></g>
+</defs>
+<rect width="920" height="222" rx="9" fill="#faf7eb"/>
+<rect x="10" y="8" width="900" height="206" fill="url(#grid)"/>
+<path d="M34 0V222" stroke="#e56342" opacity=".42"/>
+<g fill="#fff" stroke="#2149cf" stroke-opacity=".25"><circle cx="16" cy="22" r="5"/><circle cx="16" cy="66" r="5"/><circle cx="16" cy="111" r="5"/><circle cx="16" cy="156" r="5"/><circle cx="16" cy="200" r="5"/></g>
+<g fill="#2149cf" font-family="Consolas,monospace" font-size="14" letter-spacing="2">
+<path d="M61 36h21L65 54h17M90 31L77 47h17" fill="none" stroke="#2149cf" stroke-width="4"/>
+<text x="110" y="49">ENGINEERING NOTES</text>
+<text x="65" y="180" letter-spacing="1">NANJING  /  32°03′ N</text></g>
+<g fill="#202827" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="bold">
+<text x="60" y="132" font-size="68">张力</text><text x="220" y="130" font-size="34" font-family="Arial,sans-serif" letter-spacing="2">ZHANG LI</text></g>
+<path d="M59 146Q152 139 206 144L162 147" fill="none" stroke="#2149cf" stroke-width="2.5"/>
+<circle cx="752" cy="130" r="45" fill="#ff8356" opacity=".85"/>
+<g stroke="#2149cf" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M462 179H888M504 188H684M741 188H849M585 197H635M670 198H726"/>
+<path opacity=".55" d="M468 177v-25h22v-29h16v16h9v-36l15-13v-8l7 13v55h14v-27h20v31h12v-14h25v38M524 107v47m6-54v47M772 178v-27h18v-17h17v44M860 177v-52h9v21h13v32"/>
+<path fill="#faf7eb" d="M498 179Q632 72 777 179H751Q635 103 522 179Z"/>
+<path fill="url(#slat)" d="M498 179Q632 72 777 179H751Q635 103 522 179Z"/>
+<path d="M501 168Q632 66 771 168M563 136v13m65-30v12m74 2v13M577 158v21h11v-25m103 0v25h11v-20"/>
+<g transform="translate(833 83)" fill="#faf7eb"><path d="M0-38V0M-5-18H5M-3-24H3"/><use href="#tier" transform="translate(0 -8) scale(.65)"/><use href="#tier" transform="translate(0 7) scale(.76)"/><use href="#tier" transform="translate(0 23) scale(.9)"/><use href="#tier" transform="translate(0 41)"/><use href="#tier" transform="translate(0 61) scale(1.16)"/><path d="M-24 84H24L31 96H-31Z"/></g>
+<path d="M447 84C510 12 612 98 565 99C519 96 595 39 659 51S717 55 738 43" stroke-dasharray="5 7"/>
+<path fill="#faf7eb" d="M740 36L803 16L763 62L760 44ZM760 44L803 16L771 48L763 62"/>
+<path d="M690 93l8 3 7-7m-41-10 7 3 5-6"/>
+</g></svg>
