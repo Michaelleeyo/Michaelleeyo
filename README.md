@@ -1,12 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/night.svg">
-  <img alt="张力 · 工程手记 · 南京" src="./assets/day.svg" width="100%">
-</picture>
-
-我在南京，做项目负责人、全栈交付与前线部署工程师（FDE）。从网络设备测试一路做到项目交付，独立远程交付四所高校的定制系统，负责从需求梳理、上线验收到持续运维的全流程。
-
-4 所高校独立交付　·　三校缴费覆盖近万人　·　互评页 10s+ → 约 1s　·　等保三级 / 密评整改
-
 [个人网站](https://me.michaellee.win/)　·　[交付案例](https://me.michaellee.win/#work)　·　[简历 PDF](https://me.michaellee.win/resume.pdf)　·　[发邮件](mailto:hi@michaellee.win)
 
 ## 精选项目
