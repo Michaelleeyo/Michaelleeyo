@@ -1,4 +1,4 @@
-[个人网站](https://me.michaellee.win/)　·　[交付案例](https://me.michaellee.win/#work)　·　[简历 PDF](https://me.michaellee.win/resume.pdf)　·　[发邮件](mailto:hi@michaellee.win)
+[个人网站](https://me.michaellee.win/)　·　[交付案例](https://me.michaellee.win/#work)　·　[发邮件](mailto:hi@michaellee.win)
 
 ## 精选项目
 
