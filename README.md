@@ -11,6 +11,8 @@
 
 ## 精选项目
 
+**[agent-harness](https://github.com/Michaelleeyo/agent-harness)**　面向编码 Agent 的确定性工程护栏。让大模型负责理解与执行，用零依赖 Python 控制面约束乐观锁任务账本、需求澄清门禁、9 维业务影响推导、文件快照自动过期、机器验收执行与独立盲审（MIT）。
+
 **[工程手记](https://github.com/Michaelleeyo/resume)**　我的个人网站。用手绘插图和交互演示，记录做项目时遇到的问题和取舍。
 
 **[银河 E8 × Apple Music](https://github.com/Michaelleeyo/galaxy-e8-apple-music-compat)**　为了在车上获得更好的音乐体验，我做了车机兼容适配，公开了构建工具和验证记录。
@@ -19,4 +21,4 @@
 
 ## 常用工具
 
-Python · TypeScript · MySQL · Docker · Kubernetes · Playwright
+Python · TypeScript · MySQL · SQLite · Docker · Kubernetes · Playwright · MCP
